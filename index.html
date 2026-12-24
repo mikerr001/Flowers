@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Botanical Flowers</title>
+<meta name="description" content="Interactive 3D flowers drawn with points and lines. Open one in your browser and play with it.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #000;
+    color: #f3eef0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+  }
+  header, main, footer { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  header { padding-top: 56px; padding-bottom: 32px; }
+  h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
+  p { margin: 0; color: #b9adb2; }
+  main { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .flower { display: block; color: inherit; text-decoration: none; }
+  .flower img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 8 / 9;
+    object-fit: cover;
+    border: 1px solid #2c2327;
+    border-radius: 10px;
+    transition: border-color 0.2s ease;
+  }
+  .flower:hover img { border-color: #ff4f93; }
+  .flower h2 { margin: 14px 0 2px; font-size: 1.2rem; font-weight: 600; }
+  .flower:hover h2 { color: #ff8bb7; }
+  a:focus-visible { outline: 2px solid #ff8bb7; outline-offset: 6px; border-radius: 10px; }
+  footer { padding-top: 48px; padding-bottom: 48px; }
+  footer a { color: #ff8bb7; }
+  @media (max-width: 760px) {
+    header { padding-top: 36px; }
+    main { grid-template-columns: 1fr; gap: 36px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>3D Botanical Flowers</h1>
+  <p>Pick a flower to open it in your browser.</p>
+</header>
+<main>
+  <a class="flower" href="botanical-point-lines.html">
+    <img src="images/botanical-point-lines.jpg" width="800" height="900" alt="Crimson lilies drawn with fine points and lines">
+    <h2>Botanical Studio</h2>
+    <p>Seven arrangements, from lily and rose to a mixed bouquet.</p>
+  </a>
+  <a class="flower" href="pinkblue.html">
+    <img src="images/pinkblue.jpg" width="800" height="900" alt="Electric pink lilies edged in cobalt blue, with butterflies">
+    <h2>Pink &amp; Blue Lily</h2>
+    <p>Drag to orbit, and click to summon butterflies.</p>
+  </a>
+  <a class="flower" href="tulip.html">
+    <img src="images/tulip.jpg" width="800" height="900" alt="Striped pink tulips with golden centres">
+    <h2>Tulip</h2>
+    <p>Striped pink tulips on a black background.</p>
+  </a>
+</main>
+<footer>
+  <p>Want the code? <a href="https://github.com/mikerr001/Flowers">View the repository on GitHub</a>.</p>
+</footer>
+</body>
+</html>
